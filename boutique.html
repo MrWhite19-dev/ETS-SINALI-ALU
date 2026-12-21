@@ -15,7 +15,7 @@
     <a class="brand" href="index.html" aria-label="Ets Sinali Alu, accueil"><span class="brand-mark">SA</span><span class="brand-name">ETS <b>SINALI ALU</b><small>VITRERIE · MIROITERIE</small></span></a>
     <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
     <nav class="nav">
-      <a href="index.html">Accueil</a><a class="active" href="boutique.html">Nos services</a><a href="index.html#apropos">À propos</a><a class="nav-cta" href="#contact">Demander un devis</a>
+      <a href="index.html">Accueil</a><a class="active" href="boutique.html">Nos services</a><a href="index.html#apropos">À propos</a><a class="nav-cta" href="#commande">Commander / Devis</a>
     </nav>
   </header>
 
@@ -32,6 +32,39 @@
           <article class="catalog-card"><div class="catalog-photo photo-two"><span>02</span></div><div class="catalog-info"><span class="eyebrow">MIROIR</span><h3>Travaux de miroiterie</h3><p>Miroirs et finitions décoratives pour vos pièces et vos aménagements.</p><a href="#contact" class="text-link">Demander un devis →</a></div></article>
           <article class="catalog-card"><div class="catalog-photo photo-three"><span>03</span></div><div class="catalog-info"><span class="eyebrow">ALUMINIUM</span><h3>Aménagement aluminium</h3><p>Étude de vos besoins en aluminium pour un résultat adapté à votre espace.</p><a href="#contact" class="text-link">Demander un devis →</a></div></article>
         </div>
+      </div>
+    </section>
+
+
+    <section class="order-section section" id="commande">
+      <div class="container order-grid">
+        <div class="order-intro">
+          <span class="eyebrow">DEVIS & COMMANDE</span>
+          <h2>Parlez-nous de<br>votre <em>projet.</em></h2>
+          <p>Décrivez votre besoin. Votre demande sera préparée et envoyée directement à Ets Sinali Alu sur WhatsApp.</p>
+          <div class="order-points"><span><b>01</b> Décrivez votre besoin</span><span><b>02</b> Envoyez sur WhatsApp</span><span><b>03</b> Recevez votre réponse</span></div>
+        </div>
+        <form class="order-form" id="whatsappOrderForm">
+          <div class="form-heading"><span class="eyebrow">VOTRE DEMANDE</span><span class="form-required">* Obligatoire</span></div>
+          <div class="form-row">
+            <label>Nom et prénom *<input name="name" type="text" placeholder="Votre nom" required></label>
+            <label>Téléphone *<input name="phone" type="tel" placeholder="Votre numéro" required></label>
+          </div>
+          <div class="form-row">
+            <label>Prestation *
+              <select name="service" required><option value="">Choisir</option><option>Vitrerie</option><option>Miroiterie</option><option>Solutions aluminium</option><option>Autre demande</option></select>
+            </label>
+            <label>Quantité<input name="quantity" type="text" placeholder="Ex. : 2 fenêtres"></label>
+          </div>
+          <div class="form-row">
+            <label>Dimensions<input name="dimensions" type="text" placeholder="Ex. : 120 × 150 cm"></label>
+            <label>Lieu du chantier<input name="location" type="text" placeholder="Commune / quartier"></label>
+          </div>
+          <label>Description du projet *<textarea name="details" rows="4" placeholder="Décrivez votre projet..." required></textarea></label>
+          <button class="btn btn-primary order-submit" type="submit">Envoyer sur WhatsApp <span>↗</span></button>
+          <p class="form-privacy">Aucun paiement sur le site. Vous échangez directement avec l'entreprise.</p>
+          <p class="form-error" id="orderFormError" role="alert" aria-live="polite"></p>
+        </form>
       </div>
     </section>
 
